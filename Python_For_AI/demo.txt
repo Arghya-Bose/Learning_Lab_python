@@ -1,0 +1,4 @@
+I am learning Python for AI.
+I know Blockchain
+And I also know Android Development.
+I am learning ML too
